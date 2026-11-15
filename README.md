@@ -12,7 +12,7 @@
 
 🛠️ Technical Skills
 - **Languages:** Python, C++, JavaScript
-- **Frontend:** HTML, CSS, Bootstrap, React
+- **Frontend:** HTML, CSS, React
 - **Backend:** Node.js, Express.js
 - **Database:** SQL, MongoDB
 - **Tools:** Git, GitHub, VS Code
