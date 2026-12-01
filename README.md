@@ -11,7 +11,7 @@
 - 🎯 Working towards becoming a skilled Software Developer.
 
 🛠️ Technical Skills
-- **Languages:** Python, C++, JavaScript
+- **Languages:** Python, C++, JavaScript,Ai/ML
 - **Frontend:** HTML, CSS, React
 - **Backend:** Node.js, Express.js
 - **Database:** SQL, MongoDB
